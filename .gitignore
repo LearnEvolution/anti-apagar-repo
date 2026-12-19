@@ -1,0 +1,12 @@
+auth/
+node_modules/
+mensagens.json
+apagadas.json
+midias/
+apagadas/
+fotos/
+demo/
+*.log
+nohup.out
+*.wav
+.env
