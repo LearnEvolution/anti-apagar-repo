@@ -48,3 +48,7 @@ Abra http://localhost:3000
 - Use apenas na **sua própria conta**. Não use para espionar terceiros. Respeite a LGPD e avise quem for monitorado.
 - A pasta `auth` é a chave da sua conta: **nunca** envie para o GitHub nem compartilhe.
 - Este projeto não captura mensagens de visualização única nem a confirmação de leitura de ninguém.
+
+## Créditos
+
+Projeto criado por [Cleber Almeida](https://github.com/LearnEvolution) e [Jean Pierre](https://github.com/0xjeanpierre).
