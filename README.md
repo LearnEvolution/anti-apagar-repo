@@ -240,7 +240,6 @@ Gostou? Deixe uma ⭐ no repositório, abra uma *issue* com dúvidas ou envie um
 | | |
 |---|---|
 | **Cleber Almeida** | [GitHub @LearnEvolution](https://github.com/LearnEvolution) · [LinkedIn](https://www.linkedin.com/in/cleber-almeida-dos-santos-ti) |
-| **Jean Pierre** | [GitHub @0xjeanpierre](https://github.com/0xjeanpierre) |
 
 Feito com Node.js, [Baileys](https://github.com/WhiskeySockets/Baileys), pino, Tailwind CSS e Termux.
 
